@@ -1,32 +1,131 @@
-# Secure Cloud Storage System with Dual Access Control
+======================== README.md ========================
 
-## Overview
-A comprehensive, intermediate-level secure cloud storage application built with Python and Flask. It features secure user authentication, role-based access control (RBAC), AES-256 file encryption at rest, and suspicious activity monitoring. 
+# SecureCloud - Secure Cloud Storage System with Dual Access Control
 
-## Key Features
-- **Secure Authentication:** `bcrypt` password hashing to protect user credentials.
-- **Role-Based Access Control (RBAC):** Tiered permission levels (Admin, User, Guest) enforced via custom route decorators.
-- **Dual Access Control:** Users only have access to files they own or files explicitly shared with them via the database.
-- **Encryption at Rest:** Uploaded files are mathematically scrambled using AES-256 (`cryptography.fernet`) before being saved to the server. Files are decrypted dynamically in-memory upon authorized download.
-- **Security Monitoring (SOC):** Admin dashboard to monitor global system activity, detecting rule-based anomalies like brute-force login attempts and unauthorized file access.
+## Project Overview
+VaultX is a secure cloud-based file storage and sharing system developed using Python Flask and cybersecurity concepts. The system provides dual-layer access control using authentication and authorization mechanisms to protect sensitive files from unauthorized access.
 
-## Tech Stack
-- **Frontend:** HTML5, CSS3, Bootstrap 5, Jinja2
-- **Backend:** Python, Flask, Flask-Login, Flask-SQLAlchemy
-- **Database:** SQLite (Easily migratable to PostgreSQL/MySQL)
-- **Security:** bcrypt, cryptography (AES), Werkzeug secure_filename
+The project includes secure user login, encrypted file storage, role-based access control, suspicious activity detection, and activity monitoring features.
 
-## How to Run Locally
-1. Clone the repository.
-2. Create a virtual environment: `python -m venv venv`
-3. Activate the virtual environment:
-   - Windows: `.\venv\Scripts\activate`
-   - Mac/Linux: `source venv/bin/activate`
-4. Install dependencies: `pip install -r requirements.txt`
-5. Run the application: `python app.py`
-6. Access the application at `http://127.0.0.1:5000`
+This project demonstrates concepts related to:
+- Cloud Computing
+- Cybersecurity
+- Secure Authentication
+- File Encryption
+- Role-Based Access Control
+- Secure File Management
 
-## Future Scope
-- Integration with AWS S3 for scalable cloud storage.
-- Machine Learning models for advanced anomaly detection.
-- Multi-Factor Authentication (MFA/2FA).
+------------------------------------------------------------
+
+## Features
+
+- User Registration and Login
+- Secure Password Hashing using bcrypt
+- AES File Encryption and Decryption
+- Role-Based Access Control
+- Secure File Upload and Download
+- Admin/User/Guest Permissions
+- Suspicious Login Detection
+- Activity Logs and Monitoring
+- Secure Cloud-Style File Storage
+- Dashboard for File and User Management
+
+------------------------------------------------------------
+
+## Technologies Used
+
+Frontend:
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+Backend:
+- Python
+- Flask
+
+Database:
+- MySQL / SQLite
+
+Security:
+- bcrypt
+- Cryptography (AES Encryption)
+
+------------------------------------------------------------
+
+## Folder Structure
+
+VaultX/
+│
+├── app.py
+├── auth.py
+├── encryption.py
+├── upload.py
+├── permissions.py
+├── database.py
+│
+├── templates/
+├── static/
+├── uploads/
+├── encrypted_files/
+└── logs/
+
+------------------------------------------------------------
+
+## Installation
+
+1. Install Python
+2. Install required libraries:
+
+pip install flask
+pip install flask-login
+pip install flask_sqlalchemy
+pip install bcrypt
+pip install cryptography
+
+------------------------------------------------------------
+
+## How to Run
+
+1. Open terminal
+2. Navigate to project folder
+3. Run:
+
+python app.py
+
+4. Open browser:
+http://127.0.0.1:5000
+
+------------------------------------------------------------
+
+## Security Features
+
+- Password Hashing
+- AES Encryption
+- Session Management
+- Access Control
+- Suspicious Activity Detection
+- Secure Authentication
+
+------------------------------------------------------------
+
+## Future Improvements
+
+- OTP Verification
+- Firebase Integration
+- AI-Based Threat Detection
+- Email Alerts
+- Cloud Deployment
+
+------------------------------------------------------------
+
+## Resume Description
+
+Developed a secure cloud-based file storage and sharing system with dual-layer access control, encrypted file storage, secure authentication, and suspicious activity monitoring using Flask, MySQL, and AES encryption.
+
+============================================================
+============================================================
+
+raffic signal timing in real time.
+
+============================================================
