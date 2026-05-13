@@ -1,5 +1,3 @@
-======================== README.md ========================
-
 # SecureCloud - Secure Cloud Storage System with Dual Access Control
 
 ## Project Overview
